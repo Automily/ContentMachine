@@ -37,6 +37,13 @@ local control plane.
 - Maintainers and contributors experimenting with responsible automation around
   product updates, demos, and community content.
 
+## Make Original Videos
+
+`studio/` renders original short-form videos from script files: ElevenLabs
+voiceover, synced TikTok-style captions and animated backgrounds, built with
+Remotion. Finished videos go straight into the account queues. See
+[studio/README.md](studio/README.md).
+
 ## Features
 
 - Manage multiple brands/accounts with isolated queues and browser sessions.
